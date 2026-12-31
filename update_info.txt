@@ -1,5 +1,5 @@
 STATUS=ACTIVE
-DLL_VERSION=3
+DLL_VERSION=4
 DLL_SHA256=C67EA498A6C5154AF6B5B85C0C4A64BBAE5ECF78D7BC123D80742ADF2878AFDC
 DLL_URL=https://raw.githubusercontent.com/alghafoormovies-svg/MxMbypass/main/MxMBypass.dll
-CHANGELOG=Auto-updated MxMBypass.dll v3
+CHANGELOG=Auto-updated MxMBypass.dll v4
